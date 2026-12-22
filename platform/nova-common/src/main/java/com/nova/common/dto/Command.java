@@ -1,4 +1,6 @@
-package com.nova.common.result;
+package com.nova.common.dto;
+
+import java.io.Serial;
 
 /**
  * Command request from Client.
@@ -8,6 +10,7 @@ package com.nova.common.result;
  */
 public abstract class Command extends DTO {
 
+    @Serial
     private static final long serialVersionUID = 1L;
 
 }

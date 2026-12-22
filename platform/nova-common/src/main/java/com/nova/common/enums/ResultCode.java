@@ -1,4 +1,4 @@
-package com.nova.common.result;
+package com.nova.common.enums;
 
 import com.nova.common.exception.ErrorCode;
 import lombok.Getter;
@@ -12,8 +12,6 @@ public enum ResultCode implements ErrorCode {
     NOT_FOUND("NOT_FOUND", "请求资源不存在"),
     SERVER_ERROR("SERVER_ERROR", "服务器内部异常"),
     // 业务自定义错误码
-    USER_NOT_EXIST("USER_NOT_EXIST", "用户不存在"),
-    USER_PASSWORD_ERROR("USER_PASSWORD_ERROR", "密码错误"),
     REPEAT_SUBMIT("REPEAT_SUBMIT", "请勿重复提交");
 
     private final String code;

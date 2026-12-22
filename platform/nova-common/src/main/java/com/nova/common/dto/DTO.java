@@ -1,4 +1,4 @@
-package com.nova.common.result;
+package com.nova.common.dto;
 
 import java.io.Serial;
 import java.io.Serializable;
